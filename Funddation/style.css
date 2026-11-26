@@ -1,0 +1,97 @@
+ /* name selectore  & grouping selector 0, 0, 1*/
+
+span , p{                       
+  background-color: rgb(148, 239, 148);
+}
+
+/* id selector  1, 0, 0*/
+
+#parent{
+  width: 600px;
+  height: 550px;
+  border: 2px solid black;
+  background-color: lightblue;
+}
+
+/* class selector 0,1,0 */
+
+.child1{
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  border: 2px solid black;
+  text-align: center;
+}
+
+.child2{
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  border: 2px solid black;
+  text-align : center;
+  position : relative;
+  left : 250px;
+}
+
+.child3{
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+  border: 2px solid black;
+  text-align : center;
+  position : fixed;
+  left: 400px;
+}
+
+.absolute-demo{
+  width: 200px;
+  height: 200px;
+  background-color: purple;
+  border: 2px solid black;
+  position : relative;
+}
+
+.absolute-box {
+  position: absolute;
+  top: 80px;
+  left: 100px;
+  padding: 12px;
+  background-color: rgb(9, 40, 178);
+  color: white;
+}
+
+.child5{
+  width: 100px;
+  height: 100px;
+  background-color: orange;
+  border: 2px solid black;
+  text-align : center;
+}
+
+
+
+/* Combinators select elements based on their position relative to other elements in the HTML tree */
+
+/* selects all <p> elements anywhere */
+
+.comb p {
+  background-color : green;
+}
+
+/* elements that are direct children */
+
+.comb1 > p {
+  background-color : rgb(4, 33, 148);
+}
+
+/* selects the first <p> placed immediately after */
+
+.comp + p {
+  background-color : rgb(144, 6, 6);
+}
+
+/* selects all <p> elements that follow an <h1> and share the same parent */
+
+.cant ~ p {
+  background-color : rgb(191, 38, 91);
+}
