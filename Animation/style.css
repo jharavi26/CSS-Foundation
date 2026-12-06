@@ -1,0 +1,45 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Define CSS variables for colors */
+
+:root {
+  --primary-background-color-red: red;
+  --primary-background-color-green: green;
+  --primary-background-color-gold: gold;
+  --primary-background-color-aqua: aqua;
+}
+
+body{
+  background-color: var(--primary-background-color-aqua);
+}
+
+@media (max-width: 768px) {           
+  body{
+  background-color: var(--primary-background-color-green);
+  }
+}
+ 
+/* when height is greater than width */
+
+@media (orientation: portrait) {               
+  h1{
+    text-align: center;
+    size: 12px;
+  }
+}
+
+@media (orientation: landscape) {
+  h1{
+    size: 20px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 800px){
+  body{
+    background-color: var(--primary-background-color-gold);
+  }
+}
