@@ -44,4 +44,38 @@ h1{
   color: black;
 }
 
+.container{
+  display: grid;
+  grid-template-rows: repeat(4, 100px);
+  grid-template-columns: repeat(3, 1fr);
+  border: 2px solid white;
+  margin-top : 20px;
+}
+
+.box{
+  border: 2px solid aqua;
+  text-align : center;
+  background-color: rgb(5, 29, 133);
+}
+
+.box1 {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  background-color: rgb(189, 35, 61)
+}
+
+.box2 {
+  grid-row-start: 1;
+  grid-row-end: 3;
+  background-color: green;
+}
+
+.box8{
+  background-color: yellow;
+  grid-column : 1 / span 2;
+  color: black;
+}
+
+
+
 
