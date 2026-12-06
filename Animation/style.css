@@ -43,3 +43,41 @@ body{
     background-color: var(--primary-background-color-gold);
   }
 }
+
+.parent{
+  margin-top: 50px;
+  height: 600px;
+  width: 600px;
+  background-color: rgb(137, 207, 137);
+  border: 2px solid black;
+}
+
+.box1{
+  width: 250px;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: yellow;
+  transform: scale(0.7);
+}
+
+.box2{
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: yellow;
+  transform: skew(5deg, 6deg);
+}
+
+.box3{
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: yellow;
+  transform: translate(300px, 30px) rotate(180deg);;
+}
